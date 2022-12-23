@@ -1,3 +1,5 @@
 **NEED STATEMENT**:"UK gruha seva" is in need of an automated rangoli drawing machine that is able to draw different designs and patterns using rangoli on the floor.
 3.1 QUESTION AND ANSWERS.
 ![image](https://user-images.githubusercontent.com/119639855/209326013-20158667-11ce-4526-a77e-f6ced8f2bb04.png)
+
+

@@ -2,4 +2,5 @@
 3.1 QUESTION AND ANSWERS.
 ![image](https://user-images.githubusercontent.com/119639855/209326013-20158667-11ce-4526-a77e-f6ced8f2bb04.png)
 
-
+3.2 PROBLEM DEFINITION.
+Design a semi automatic rangoli bot that is portable, user friendly ,light weight, safe to use and Aesthetically pleasing.The bot should be able to do rangoli design, should have cost limit upto Rs.3000, have a size of 1ftx1ftx1ft and that of rangoli design is 1ftx1ft. The bot must indicate when the rangoli gets over, should indicate the completion of process and should be able to detect the obstacle.

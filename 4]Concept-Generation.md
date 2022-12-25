@@ -26,6 +26,8 @@ SL NO. | USER PERSPECTIVE | DESIGNER PERSPECTIVE
 4.2 FUNCTION TREE
 ![Screenshot_20221225_154914](https://user-images.githubusercontent.com/119639855/209464236-ac6cf42f-7efd-41e6-89de-6f7ab1251b2d.png)
 
+4.3 MORPHOLOGICAL CHART
+![Screenshot_20221220_105138](https://user-images.githubusercontent.com/119639855/209464288-24e62f93-8e8b-4fb9-8d0f-c39bb275d6d9.png)
 
 
 

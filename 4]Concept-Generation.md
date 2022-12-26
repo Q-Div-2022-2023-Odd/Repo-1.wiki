@@ -39,8 +39,8 @@ DESIGN 2
 ![IMG-20221225-WA0060](https://user-images.githubusercontent.com/119639855/209556976-808b8cfe-3b38-4d3f-ba44-3ba55552efa8.jpg)
 
 DESIGN 3
+![IMG_20221226_194021](https://user-images.githubusercontent.com/119639855/209557231-c86d4f35-7572-4781-afcf-0f7239801294.jpg)
 
-![IMG_20221226_193838](https://user-images.githubusercontent.com/119639855/209557136-d9a98424-8a0a-4602-935c-c28b3c778744.jpg)
 
 DESIGN 4
 

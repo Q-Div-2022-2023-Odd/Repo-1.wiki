@@ -34,6 +34,13 @@ SL NO. | USER PERSPECTIVE | DESIGNER PERSPECTIVE
 DESIGN 1
 ![IMG-20221225-WA0061](https://user-images.githubusercontent.com/119639855/209556880-33fb53a0-a359-4d8a-8823-d788350ab63d.jpg)
 
+DESIGN 2
+![IMG-20221225-WA0055](https://user-images.githubusercontent.com/119639855/209556965-d203c12e-34f4-4cad-9389-c748fb5cdbf8.jpg)
+![IMG-20221225-WA0060](https://user-images.githubusercontent.com/119639855/209556976-808b8cfe-3b38-4d3f-ba44-3ba55552efa8.jpg)
+
+DESIGN 3
+
+
 
 
 

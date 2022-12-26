@@ -30,6 +30,9 @@ SL NO. | USER PERSPECTIVE | DESIGNER PERSPECTIVE
 ![Screenshot_20221220_105138](https://user-images.githubusercontent.com/119639855/209464288-24e62f93-8e8b-4fb9-8d0f-c39bb275d6d9.png)
 
 
+4.4 DESIGNS
+DESIGN 1
+![IMG-20221225-WA0061](https://user-images.githubusercontent.com/119639855/209556880-33fb53a0-a359-4d8a-8823-d788350ab63d.jpg)
 
 
 

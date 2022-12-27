@@ -8,7 +8,7 @@ SL NO. | USER PERSPECTIVE | DESIGNER PERSPECTIVE
 2 | Indication when rangoli gets over in the container | Place a sensor for detection of rangoli when it gets over
 3 |  Movement of the bot|
 4 | Indication when the design is completed | Pour the rangoli in appropriate quantity
-5 | Refill the rangoli(both colour and white) bottle when it gets over | Detect the obstacle   
+5 | Refill the rangoli bottle when it gets over | Detect the obstacle   
 6 |   | Check the availabilty of rangoli
 7 |   | Refill the colour
 8 |   | Alert by giving alarm if there is any obstacle

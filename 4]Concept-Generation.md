@@ -6,7 +6,7 @@ SL NO. | USER PERSPECTIVE | DESIGNER PERSPECTIVE
 -- | -- | --
 1 | Make a rangoli Design | Place the holder for rangoli containeer
 2 | Indication when rangoli gets over in the container | Place a sensor for detection of rangoli when it gets over
-3   Movement of the bot
+3 |  Movement of the bot|
 4 | Indication when the design is completed | Pour the rangoli in appropriate quantity
 5 | Refill the rangoli(both colour and white) bottle when it gets over | Detect the obstacle   
 6 |   | Check the availabilty of rangoli
